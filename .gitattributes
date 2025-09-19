@@ -1,1 +1,2 @@
 *.pack filter=lfs diff=lfs merge=lfs -text
+viajesfrontend/.angular/cache/20.3.2/angular-webpack/*.pack filter=lfs diff=lfs merge=lfs -text
