@@ -1,0 +1,14 @@
+ERESOLVE fix (alineado a Angular 20.3.2 + TypeScript 5.9):
+
+1) Limpiar e instalar (Windows):
+   rd /s /q node_modules
+   del package-lock.json
+   npm cache verify
+   npm i
+
+2) Si sigue fallando, fuerza el TS 5.9 y reinstala:
+   npm i -D typescript@~5.9
+   npm i
+
+3) Ejecutar:
+   ng serve -o
